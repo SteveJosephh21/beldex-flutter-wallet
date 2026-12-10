@@ -12,7 +12,7 @@
 # IntelliJ related
 *.iml
 *.ipr
-*.iws
+*.iws/kotlin-profile
 .idea/
 
 # The .vscode folder contains launch configuration and tasks you configure in
