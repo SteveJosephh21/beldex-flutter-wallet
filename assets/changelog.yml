@@ -152,3 +152,7 @@
   changes:
     - Added Multi language support
     - Minor bug fixes
+-
+  version: 2.4.1
+  changes:
+    - Minor bug fixes
