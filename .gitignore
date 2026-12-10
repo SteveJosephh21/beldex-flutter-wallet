@@ -104,3 +104,5 @@ android/app/.externalNativeBuild/
 
 # Flutter generated files
 **/ios/Flutter/ephemeral/
+# Widget Preview related
+.widget_preview/
